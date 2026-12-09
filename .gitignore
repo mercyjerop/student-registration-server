@@ -1,0 +1,39 @@
+
+# Dependencies
+node_modules/
+
+# Student personal information
+students.json
+uploads/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# Build and generated files
+build/
+dist/
+.gradle/
+**/build/
+
+# Java and Android generated files
+local.properties
+
+# Signing keys and credentials
+*.jks
+*.keystore
+git-practice/
